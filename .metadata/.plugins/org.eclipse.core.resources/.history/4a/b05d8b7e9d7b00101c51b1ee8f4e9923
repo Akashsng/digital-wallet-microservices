@@ -1,0 +1,10 @@
+package com.user.service;
+
+import com.user.dtos.UserRequestDTO;
+import com.user.dtos.UserResponseDTO;
+
+public interface UserService {
+
+	UserResponseDTOS createUser(UserRequestDTO dto);
+
+}

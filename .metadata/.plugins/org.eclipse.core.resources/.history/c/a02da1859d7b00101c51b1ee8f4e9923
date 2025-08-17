@@ -1,0 +1,13 @@
+package com.user.service;
+
+import com.user.dtos.UserRequestDTO;
+
+public class UserServiceImpl implements UserService {
+
+	@Override
+	public UserResponseDTO createUser(UserRequestDTO dto) {
+		// TODO Auto-generated method stub
+		return null;
+	}
+
+}

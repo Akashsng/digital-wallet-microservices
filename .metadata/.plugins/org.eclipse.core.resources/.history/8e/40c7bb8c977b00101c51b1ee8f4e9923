@@ -1,0 +1,5 @@
+package com.user.dtos;
+
+public class UserRequestDTO {
+
+}
